@@ -1,0 +1,150 @@
+<resources>
+    <string name="app_name">Wallet budget - مصاريف</string>
+    <string name="title_activity_history">HistoryActivity</string>
+    <string name="home">الرئيسية</string>
+    <string name="income">الدخل</string>
+    <string name="outcome">الخارج</string>
+    <string name="total_income">اجمالي الدخل</string>
+    <string name="total_outcome">اجمالي الخارج</string>
+    <string name="recent_transaction">العمليات الاخيرة</string>
+    <string name="no_transaction_yet">لا يوجد عمليات دخل حتي الان</string>
+    <string name="click_to_add_transaction">اضغط + لاضافة عمليات دخل</string>
+    <string name="no_categories_yet">لا يوجد اصناف حتي الان</string>
+    <string name="click_to_add_categories">اضغط + لاضافة الاصناف</string>
+    <string name="no_enouph_money">لا توجد مصروفات</string>
+    <string name="add_income">اضافة دخل</string>
+    <string name="income_name">اسم الدخل</string>
+    <string name="category_name">اسم الصنف</string>
+    <string name="amount">المبلغ</string>
+    <string name="please_enter_avalid_number">برجاء ادخال رقم صحيح</string>
+    <string name="Add">اضافة</string>
+    <string name="Save">حفض</string>
+    <string name="Cancel">الغاء</string>
+    <string name="add_expenses_to">اضافة المصروفات الي</string>
+    <string name="edit_income">تعديل الدخل</string>
+    <string name="error">خطأ</string>
+    <string name="no_enough_money">لا يوجد رصيد كافٍ في %1$s! المتوفر: %2$.2f</string>
+    <string name="no_expenses_yet">لا توجد مصروفات بعد</string>
+    <string name="add_category">اضافة صنف</string>
+    <string name="categories">الاصناف</string>
+    <string name="no_transactions_month">لا توجد عمليات لهذا الشهر</string>
+    <string name="budget">الميزانية</string>
+    <string name="total_transaction">اجمالي العمليات</string>
+    <string name="total_categories">اجمالي المصروفات</string>
+    <string name="groceries">البقالة</string>
+    <string name="rent">الإيجار</string>
+    <string name="utilities">المرافق</string>
+    <string name="transportation">المواصلات</string>
+    <string name="entertainment">الترفيه</string>
+    <string name="healthcare">الرعاية الصحية</string>
+    <string name="shopping">التسوق</string>
+    <string name="other">أخرى</string>
+    <string name="share_your_suggestion">شاركنا اقتراحك</string>
+    <string name="not_enjoying_app">لا تستمتع بالتطبيق؟</string>
+    <string name="share_app_with_friends">مشاركة التطبيق مع اصدقاءك</string>
+
+    <string name="main_settings">الاعدادات الرئيسية</string>
+    <string name="help_improve">ساعدنا لتحسين تطبيقنا</string>
+    <string name="select_currency">اختيار العملة</string>
+    <string name="select_language">تغير اللغة</string>
+    <string name="rate_playstore">قيم تطبيقنا علي متجر جوجل بلاي</string>
+    <string name="share_suggestion">شاركنا اقتراحك</string>
+    <string name="not_enjoying">لا تستمتع بالتطبيق؟</string>
+    <string name="share_with_friends">مشاركة التطبيق مع اصدقاءك</string>
+    <string name="check_our_apps">تفقد تطبيقاتنا على متجر جوجل</string>
+    <string name="write_on_photos">كتابة علي الصور</string>
+    <string name="currency_converter">محول العملات</string>
+    <string name="decoration">زخرفة</string>
+    <string name="steps">خطوات</string>
+    <string name="privacy">الخصوصية</string>
+    <string name="terms_of_use">شروط الاستخدام</string>
+    <string name="no_budget_set">لم يتم تحديد ميزانيتك بعد</string>
+    <string name="please_enter_income_name">من فضلك قم بادخال نوع الدخل</string>
+
+    <string name="please_enter_category_name">من فضلك ادخل اسم الصنف</string>
+    <string name="please_enter_amountcategory">من فضلك ادخل المبلغ</string>
+
+    <string name="add_expense_to_category">إضافة مصروف إلى %1$s</string>
+    <string name="description">الوصف</string>
+    <string name="enter_expense_description">أدخل وصف مصروف %1$s</string>
+    <string name="please_enter_description">الرجاء إدخال وصف</string>
+    <string name="please_enter_amount">الرجاء إدخال المبلغ</string>
+    <string name="transaction_history">سجل المعاملات</string>
+
+
+    <array name="currency_codes">
+        <item>EGP</item>
+        <item>SAR</item>
+        <item>AED</item>
+        <item>USD</item>
+        <item>GBP</item>
+        <item>JOD</item>
+        <item>IQD</item>
+        <item>KWD</item>
+        <item>BHD</item>
+        <item>QAR</item>
+        <item>OMR</item>
+
+    </array>
+
+    <array name="currency_symbols">
+        <item>ج.م</item>
+        <item>ر.س</item>
+        <item>د.إ</item>
+        <item>$</item>
+        <item>£</item>
+        <item>د.أ</item>
+        <item>د.ع</item>
+        <item>د.ك</item>
+        <item>د.ب</item>
+        <item>ر.ق</item>
+        <item>ر.ع</item>
+    </array>
+
+    <array name="currency_names_ar">
+        <item>جنيه مصري</item>
+        <item>ريال سعودي</item>
+        <item>درهم إماراتي</item>
+        <item>دولار أمريكي</item>
+        <item>جنيه إسترليني</item>
+        <item>دينار أردني</item>
+        <item>دينار عراقي</item>
+        <item>دينار كويتي</item>
+        <item>دينار بحريني</item>
+        <item>ريال قطري</item>
+        <item>ريال عماني</item>
+    </array>
+    <string name="checkourapps">تحقق من تطبيقاتنا</string>
+    <string name="dialog_cancel">إلغاء</string>
+
+    <string name="change_currency">تغيير العملة</string>
+    <string name="expenses">النفقات</string>
+    <string name="confirm_delete_category_title">حذف الفئة</string>
+    <string name="confirm_delete_category_message">هل أنت متأكد من رغبتك في حذف الفئة "%1$s"؟ سيتم أيضًا حذف جميع النفقات في هذه الفئة.</string>
+    <string name="Delete">حذف</string>
+
+    <string name="confirm_delete_transaction_title">حذف المعاملة</string>
+    <string name="confirm_delete_transaction_message">هل أنت متأكد من رغبتك في حذف المعاملة "%1$s"؟</string>
+
+    <string name="currency_us_dollar">دولار أمريكي</string>
+    <string name="currency_euro">يورو</string>
+    <string name="currency_british_pound">جنيه إسترليني</string>
+    <string name="currency_saudi_riyal">ريال سعودي</string>
+    <string name="currency_uae_dirham">درهم إماراتي</string>
+    <string name="currency_japanese_yen">ين ياباني</string>
+    <string name="currency_chinese_yuan">يوان صيني</string>
+    <string name="currency_kuwaiti_dinar">دينار كويتي</string>
+    <string name="currency_bahraini_dinar">دينار بحريني</string>
+    <string name="currency_qatari_riyal">ريال قطري</string>
+    <string name="currency_omani_riyal">ريال عماني</string>
+    <string name="currency_egyptian_pound">جنيه مصري</string>
+    <string name="currency_jordanian_dinar">دينار أردني</string>
+    <string name="currency_turkish_lira">ليرة تركية</string>
+    <string name="currency_moroccan_dirham">درهم مغربي</string>
+    <string name="currency_algerian_dinar">دينار جزائري</string>
+    <string name="currency_tunisian_dinar">دينار تونسي</string>
+    <string name="currency_lebanese_pound">ليرة لبنانية</string>
+    <string name="currency_iraqi_dinar">دينار عراقي</string>
+    <string name="currency_canadian_dollar">دولار كندي</string>
+
+</resources>

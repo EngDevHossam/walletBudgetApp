@@ -1,0 +1,1444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:background="@color/white"
+
+        android:layout_height="match_parent">
+
+&lt;!&ndash;
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white"
+
+            tools:context=".ui.SettingsFragment">
+
+            &lt;!&ndash;
+                        <LinearLayout
+                            android:id="@+id/lineartosubscribe"
+                            android:gravity="center_vertical"
+                            android:background="@drawable/settingcustomtarqia"
+                            android:layoutDirection="rtl"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            <ImageView
+                                android:src="@drawable/crown"
+                                tools:src= "@drawable/crown"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"/>
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:id="@+id/txtsubscomplete"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/almaraibold"
+                                    android:textColor="@color/white"
+                                    android:textSize="40px"
+                                    android:layout_marginBottom="5dp"
+                                    android:text="ترقية الى فونتبوك pro"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textSize="30px"
+                                    android:textColor="@color/white"
+                                    android:fontFamily="@font/almaraibold"
+                                    android:text="حذف كل الاعلانات والتمتع بمزايا فونت!"/>
+                            </LinearLayout>
+                        </LinearLayout>
+            &ndash;&gt;
+
+            <ImageView
+                android:layout_margin="5dp"
+                android:id="@+id/left_image"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"            android:layout_gravity="center_vertical|right"
+                android:layout_marginRight="0dp"
+                android:src="@drawable/imgclose"
+                app:tint="@color/white" />
+            <TextView
+                android:layout_margin="20dp"
+                android:layout_gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textSize="20dp"
+                android:fontFamily="@font/almaraibold"
+                android:text="الاعدادات الرئيسية"/>
+           &lt;!&ndash; <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/settingbackground"
+                android:orientation="vertical">
+
+
+            </LinearLayout>&ndash;&gt;
+&lt;!&ndash;
+            <LinearLayout
+                android:id="@+id/languageButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@color/white"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/icon_language"
+                    android:layout_marginEnd="16dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="تغيير اللغة"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:fontFamily="@font/almaraibold"/>
+
+                <TextView
+                    android:id="@+id/currentLanguageText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="العربية"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:fontFamily="@font/almaraibold"/>
+            </LinearLayout>
+&ndash;&gt;
+
+
+
+
+
+            &lt;!&ndash;
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/ic_settings_wifi_data"
+                                android:layout_marginEnd="10dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/almaraibold"
+                                android:textSize="15sp"
+                                android:text="Daily Wi-Fi Data"
+                                android:textColor="@color/white"
+                                android:layout_marginEnd="10dp" />
+
+                            <androidx.appcompat.widget.SwitchCompat
+                                android:id="@+id/wifi_data_toggle"
+                                app:thumbTint="@color/white"
+                            app:trackTint="@color/maintextcolor"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+            &ndash;&gt;
+
+            <TextView
+                android:layout_margin="20dp"
+                android:textSize="15dp"
+                android:text="ساعدنا لتحسين تطبيقنا"
+                android:fontFamily="@font/almaraibold"
+                android:layout_width="match_parent"
+                android:textColor="@color/black"
+                android:layout_height="wrap_content"/>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:id="@+id/linearrate"
+                    android:padding="5dp"
+                    android:layout_margin="5dp"
+                    android:layoutDirection="rtl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:id="@+id/rateimg"
+                        android:src="@drawable/rate"
+                        tools:src= "@drawable/rate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                    <TextView
+                        android:textColor="@color/black"
+
+                        android:fontFamily="@font/almaraibold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:layout_marginRight="10dp"
+                        android:text="قيم تطبيقنا علي متجر جوجل بلاي"/>
+                </LinearLayout>
+                <View
+                    android:layout_margin="10dp"
+                    android:layout_width="match_parent"
+                    android:background="#D8C2D0"
+                    android:layout_height="1dp"></View>
+                <LinearLayout
+                    android:id="@+id/lineargmail"
+                    android:padding="5dp"
+                    android:layout_margin="5dp"
+                    android:background="@color/white"
+                    android:layoutDirection="rtl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:id="@+id/idgmail"
+                        android:src="@drawable/gmail"
+                        tools:src= "@drawable/gmail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                    <TextView
+                        android:textColor="@color/black"
+
+                        android:fontFamily="@font/almaraibold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:layout_marginRight="10dp"
+                        android:text="شاركنا اقتراحك"/>
+                </LinearLayout>
+                <View
+                    android:layout_margin="10dp"
+                    android:layout_width="match_parent"
+                    android:background="#D8C2D0"
+                    android:layout_height="1dp"></View>
+                <LinearLayout
+                    android:id="@+id/lineargmail2"
+                    android:padding="5dp"
+                    android:layout_margin="5dp"
+                    android:layoutDirection="rtl"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:id="@+id/alertgmail"
+                        android:src="@drawable/alert"
+                        tools:src= "@drawable/alert"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                    <TextView
+                        android:textColor="@color/black"
+
+                        android:fontFamily="@font/almaraibold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:layout_marginRight="10dp"
+                        android:text=" لديك مشكلة؟"/>
+                </LinearLayout>
+                <View
+                    android:layout_margin="10dp"
+                    android:layout_width="match_parent"
+                    android:background="#D8C2D0"
+                    android:layout_height="1dp"></View>
+                <LinearLayout
+                    android:id="@+id/lineargmail3"
+                    android:padding="5dp"
+                    android:layout_margin="5dp"
+                    android:layoutDirection="rtl"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:id="@+id/gmag"
+                        android:src="@drawable/breakheart"
+                        tools:src= "@drawable/breakheart"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                    <TextView
+                        android:textColor="@color/black"
+
+                        android:fontFamily="@font/almaraibold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:layout_marginRight="10dp"
+                        android:text="لا تستمتع بالتطبيق؟"/>
+                </LinearLayout>
+                <View
+                    android:layout_margin="10dp"
+                    android:layout_width="match_parent"
+                    android:background="#D8C2D0"
+                    android:layout_height="1dp"></View>
+                <LinearLayout
+                    android:id="@+id/linearshare"
+                    android:padding="5dp"
+                    android:layout_margin="5dp"
+                    android:layoutDirection="rtl"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:id="@+id/shareapp"
+                        android:src="@drawable/returnvector"
+                        tools:src= "@drawable/returnvector"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                    <TextView
+                        android:textColor="@color/black"
+
+                        android:fontFamily="@font/almaraibold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:layout_marginRight="10dp"
+                        android:text="مشاركة التطبيق مع اصدقاءك"/>
+                </LinearLayout>
+                &lt;!&ndash;   <View
+                       android:layout_margin="10dp"
+                       android:layout_width="match_parent"
+                       android:background="#D8C2D0"
+                       android:layout_height="1dp"></View>
+                   <LinearLayout
+                       android:id="@+id/restorepurchase"
+                       android:padding="5dp"
+                       android:layout_margin="5dp"
+                       android:layoutDirection="rtl"
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:gravity="center_vertical"
+                       android:orientation="horizontal">
+                       <ImageView
+                           android:src="@drawable/recycling"
+                           tools:src= "@drawable/recycling"
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"/>
+                       <TextView
+                           android:textColor="@color/text_color"
+
+                           android:fontFamily="@font/almaraibold"
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:textSize="15dp"
+                           android:layout_marginRight="10dp"
+                           android:text="استعادة الشراء"/>
+                   </LinearLayout>&ndash;&gt;
+            </LinearLayout>
+
+
+            <TextView
+                android:textSize="15dp"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_margin="20dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/almaraibold"
+                android:text="تفقد تطبيقاتنا على متجر جوجل"/>
+
+            &lt;!&ndash;     <LinearLayout
+                     android:background="@drawable/settingbackground"
+         android:layout_gravity="center"
+                     android:padding="6dp"
+                     android:layoutDirection="rtl"
+                     android:gravity="center"
+                     android:orientation="horizontal"
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content">
+                     <ImageView
+                         android:id="@+id/imgIconLeftkitaba"
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:layout_marginEnd="16dp"
+                         android:src="@drawable/get"
+                         android:scaleType="centerCrop"/>
+                     <LinearLayout
+                         android:layout_alignParentLeft="true"
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:orientation="vertical">
+                         <TextView
+
+                             android:layout_gravity="left"
+                             android:fontFamily="@font/poppins"
+                             android:textSize="15dp"
+                             android:textColor="@color/text_color"
+                             android:textFontWeight="500"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:text="Kitaba"/>
+                         <TextView
+                             android:textColor="@color/text_color"
+
+                             android:fontFamily="@font/poppins"
+                             android:textSize="15dp"
+                             android:textFontWeight="500"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:text="Arabic font | Photo design app"/>
+                     </LinearLayout>
+                     <ImageView
+                         android:layout_margin="10dp"
+                         android:id="@+id/imgIconRight"
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:background="@drawable/kitaba"
+                         android:scaleType="centerCrop"/>
+                 </LinearLayout>
+
+                 <LinearLayout
+                     android:background="@drawable/settingbackground"
+         android:layout_marginTop="10dp"
+                     android:padding="6dp"
+                     android:layoutDirection="rtl"
+                     android:gravity="center"
+                     android:orientation="horizontal"
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content">
+                     <ImageView
+                         android:id="@+id/imgweather"
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:layout_marginEnd="16dp"
+                         android:src="@drawable/get"
+                         android:scaleType="centerCrop"/>
+                     <LinearLayout
+                         android:layout_alignParentLeft="true"
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:orientation="vertical">
+                         <TextView
+                             android:layout_gravity="left"
+                             android:fontFamily="@font/poppins"
+                             android:textSize="15dp"
+                             android:textColor="@color/text_color"
+                             android:textFontWeight="500"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:text="Weather"/>
+                         <TextView
+                             android:fontFamily="@font/poppins"
+                             android:textSize="15dp"
+                             android:textColor="@color/text_color"
+                             android:textFontWeight="500"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:text="Arabic font | Photo design app"/>
+                     </LinearLayout>
+                     <ImageView
+                         android:layout_margin="10dp"
+                         android:id="@+id/imgketaba"
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:src="@drawable/kortoba"/>
+                 </LinearLayout>&ndash;&gt;
+            <LinearLayout
+                android:padding="6dp"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:id="@+id/kitabalinear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:layout_gravity="center"
+                    android:background="@color/white"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    &lt;!&ndash; Left ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/imgget"
+                        android:layout_gravity="center_vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/get"
+                        android:scaleType="centerCrop" />
+
+                    &lt;!&ndash; TextViews for description &ndash;&gt;
+                    <LinearLayout
+                        android:layout_marginLeft="5dp"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical"
+                        android:layoutDirection="ltr">
+
+                        <TextView
+                            android:textColor="@color/black"
+                            android:layout_gravity="end"
+                            android:fontFamily="@font/poppins"
+                            android:textSize="15dp"
+                            android:textFontWeight="500"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="كتابة علي الصور" />
+                        &lt;!&ndash;
+                                                <TextView
+                                                    android:textColor="@color/white"
+                                                    android:layout_gravity="end"
+                                                    android:fontFamily="@font/poppins"
+                                                    android:textSize="15dp"
+                                                    android:textFontWeight="500"
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    android:text="تصميم صور وخطوط عربية ضخمة" />&ndash;&gt;
+                    </LinearLayout>
+                    &lt;!&ndash; Right ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/imgIconRight"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:layout_marginStart="10dp"
+                        android:src="@drawable/kitaba"
+                        android:scaleType="centerCrop" />
+                </LinearLayout>
+
+                <View
+                    android:layout_margin="10dp"
+                    android:layout_width="match_parent"
+                    android:background="#D8C2D0"
+                    android:layout_height="1dp"></View>
+                <LinearLayout
+                    android:id="@+id/currencylinear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:layout_gravity="center"
+                    android:orientation="horizontal"
+                    android:background="@color/white"
+                    android:gravity="center_vertical">
+
+                    &lt;!&ndash; Left ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/imgget2"
+                        android:layout_gravity="center_vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/get"
+                        android:scaleType="centerCrop" />
+
+                    &lt;!&ndash; TextViews for description &ndash;&gt;
+                    <LinearLayout
+                        android:layout_marginLeft="5dp"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical"
+                        android:layoutDirection="ltr">
+
+                        <TextView
+                            android:textColor="@color/black"
+                            android:layout_gravity="end"
+                            android:fontFamily="@font/poppins"
+                            android:textSize="15dp"
+                            android:textFontWeight="500"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="
+محول العملات" />
+
+                        &lt;!&ndash;    <TextView
+                                android:textColor="@color/white"
+                                android:layout_gravity="end"
+                                android:fontFamily="@font/poppins"
+                                android:textSize="15dp"
+                                android:textFontWeight="500"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="  تحويل جميع العملات العالمية  " />&ndash;&gt;
+                    </LinearLayout>
+                    &lt;!&ndash; Right ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/imgIconcurrency"
+                        android:layout_width="40dp"
+                        android:layout_gravity="end"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="10dp"
+                        android:src="@drawable/currency"
+                        android:scaleType="centerCrop" />
+                </LinearLayout>
+                <View
+                    android:layout_margin="10dp"
+                    android:layout_width="match_parent"
+                    android:background="#D8C2D0"
+                    android:layout_height="1dp"></View>
+                <LinearLayout
+                    android:id="@+id/zaghrafa"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:layout_gravity="center"
+                    android:orientation="horizontal"
+                    android:background="@color/white"
+                    android:gravity="center_vertical">
+
+                    &lt;!&ndash; Left ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/imgzaghrfa"
+                        android:layout_gravity="center_vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/get"
+                        android:scaleType="centerCrop" />
+
+                    &lt;!&ndash; TextViews for description &ndash;&gt;
+                    <LinearLayout
+                        android:layout_marginLeft="5dp"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical"
+                        android:layoutDirection="ltr">
+
+                        <TextView
+                            android:textColor="@color/black"
+                            android:layout_gravity="end"
+                            android:fontFamily="@font/poppins"
+                            android:textSize="15dp"
+                            android:textFontWeight="500"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="
+زخرفة" />
+
+                        &lt;!&ndash;      <TextView
+                                  android:textColor="@color/white"
+                                  android:layout_gravity="end"
+                                  android:fontFamily="@font/poppins"
+                                  android:textSize="15dp"
+                                  android:textFontWeight="500"
+                                  android:layout_width="wrap_content"
+                                  android:layout_height="wrap_content"
+                                  android:text="  تحويل جميع العملات العالمية  " />&ndash;&gt;
+                    </LinearLayout>
+
+                    &lt;!&ndash; Right ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/imzaghrafa"
+                        android:layout_width="40dp"
+                        android:layout_gravity="end"
+                        android:layout_height="40dp"
+                        android:background="@color/white"
+                        android:layout_marginStart="10dp"
+                        android:src="@drawable/zaghrafalogo"
+                        android:scaleType="centerCrop" />
+                </LinearLayout>
+                <View
+                    android:layout_margin="10dp"
+                    android:layout_width="match_parent"
+                    android:background="#D8C2D0"
+                    android:layout_height="1dp"></View>
+                <LinearLayout
+                    android:id="@+id/khatawat"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:layout_gravity="center"
+                    android:orientation="horizontal"
+                    android:background="@color/white"
+                    android:gravity="center_vertical">
+
+                    &lt;!&ndash; Left ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/khatwatget"
+                        android:layout_gravity="center_vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/get"
+                        android:scaleType="centerCrop" />
+
+                    &lt;!&ndash; TextViews for description &ndash;&gt;
+                    <LinearLayout
+                        android:layout_marginLeft="5dp"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical"
+                        android:layoutDirection="ltr">
+
+                        <TextView
+                            android:textColor="@color/black"
+                            android:layout_gravity="end"
+                            android:fontFamily="@font/poppins"
+                            android:textSize="15dp"
+                            android:textFontWeight="500"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="
+خطوات" />
+
+                        &lt;!&ndash;      <TextView
+                                  android:textColor="@color/white"
+                                  android:layout_gravity="end"
+                                  android:fontFamily="@font/poppins"
+                                  android:textSize="15dp"
+                                  android:textFontWeight="500"
+                                  android:layout_width="wrap_content"
+                                  android:layout_height="wrap_content"
+                                  android:text="  تحويل جميع العملات العالمية  " />&ndash;&gt;
+                    </LinearLayout>
+                    &lt;!&ndash; Right ImageView &ndash;&gt;
+                    <ImageView
+                        android:id="@+id/khatawatimgzakhrfa"
+                        android:layout_width="40dp"
+                        android:layout_gravity="end"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="10dp"
+                        android:src="@drawable/zatawaty"
+                        android:scaleType="centerCrop" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+&ndash;&gt;
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white">
+
+            &lt;!&ndash; Header with close button and main title &ndash;&gt;
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:layoutDirection="rtl">
+
+                <ImageView
+                    android:id="@+id/left_image"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:src="@drawable/imgclose"
+                    app:tint="@color/black" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/almaraibold"
+                    android:text="الاعدادات الرئيسية"
+                    android:gravity="center"/>
+
+            </LinearLayout>
+
+            &lt;!&ndash; Help us improve our app text &ndash;&gt;
+            <TextView
+                android:layout_margin="20dp"
+                android:textSize="15sp"
+                android:text="ساعدنا لتحسين تطبيقنا"
+                android:fontFamily="@font/almaraibold"
+                android:layout_width="match_parent"
+                android:textColor="@color/black"
+                android:layout_height="wrap_content"/>
+
+            &lt;!&ndash; Rest of your layout content &ndash;&gt;
+            &lt;!&ndash; ... &ndash;&gt;
+
+        </LinearLayout>
+        <LinearLayout
+            android:layoutDirection="ltr"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            &lt;!&ndash; Banner Ad &ndash;&gt;
+            <com.google.android.gms.ads.AdView
+                android:id="@+id/adView"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="10dp"
+                app:adSize="BANNER"
+                app:adUnitId="ca-app-pub-3940256099942544/6300978111"/> &lt;!&ndash; Test ad unit ID &ndash;&gt;
+        </LinearLayout>
+
+        <LinearLayout
+            android:layoutDirection="ltr"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:id="@+id/txtprivacy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/black"
+                android:text="|  الخصوصية "></TextView>
+            <TextView
+                android:id="@+id/txtcondition"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/white"
+
+                android:text="شروط الاستخدام "></TextView>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
+-->
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/background_color">
+
+        <!-- Header with close button and main title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:layoutDirection="rtl">
+
+            <ImageView
+                android:id="@+id/left_image"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/imgclose"
+                app:tint="@color/black" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/text_color"
+                android:textSize="20sp"
+                android:fontFamily="@font/almaraibold"
+                android:text="@string/main_settings"
+
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <!-- Help us improve our app text -->
+      <!--  <TextView
+            android:layout_margin="20dp"
+            android:textSize="15sp"
+            android:text="@string/help_improve"
+
+            android:fontFamily="@font/almaraibold"
+            android:layout_width="match_parent"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"/>-->
+
+        <LinearLayout
+            android:id="@+id/linearcurrency"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:layoutDirection="rtl"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/currencyconvertimg"
+                android:src="@drawable/baseline_currency_exchange_24"
+                app:tint="@color/purple_700"
+                android:background="@drawable/currency_icon_background"
+                android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+            <TextView
+                android:textColor="@color/text_color"
+
+                android:fontFamily="@font/almaraibold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:layout_marginRight="10dp"
+                android:text="@string/select_currency"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linearlanguage"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:layoutDirection="rtl"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/languageconvertimg"
+                android:src="@drawable/baseline_language_24"
+                android:layout_width="wrap_content"
+                android:background="@drawable/language_icon_background"
+
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:textColor="@color/black"
+                android:fontFamily="@font/almaraibold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:layout_marginRight="10dp"
+                android:text="@string/select_language"
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/linearrate"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:layoutDirection="rtl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/rateimg"
+                android:src="@drawable/rate"
+                tools:src= "@drawable/rate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:textColor="@color/text_color"
+
+                android:fontFamily="@font/almaraibold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15dp"
+                android:layout_marginRight="10dp"
+                android:text="@string/rate_playstore"
+                />
+        </LinearLayout>
+
+        <!-- Options -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Rate our app -->
+<!--
+            <LinearLayout
+                android:id="@+id/linearrate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:background="@color/white"
+                android:gravity="center_vertical"
+                android:layoutDirection="rtl"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <ImageView
+                    android:id="@+id/rateimg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/rate" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:fontFamily="@font/almaraibold"
+                    android:text="قيم تطبيقنا علي متجر جوجل بلاي"
+                    android:textColor="@color/black"
+                    android:textSize="15dp" />
+            </LinearLayout>
+-->
+
+            <View
+                android:layout_margin="10dp"
+                android:layout_width="match_parent"
+                android:background="@color/divider_color"
+
+                android:layout_height="1dp"/>
+
+            <!-- Share your suggestion -->
+            <LinearLayout
+                android:id="@+id/lineargmail"
+                android:padding="5dp"
+                android:layout_margin="5dp"
+                android:background="@color/background_color"
+
+                android:layoutDirection="rtl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/idgmail"
+                    android:src="@drawable/gmail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/almaraibold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:layout_marginRight="10dp"
+                    android:text="@string/share_your_suggestion"
+                    />
+            </LinearLayout>
+<!--
+            <View
+                android:layout_margin="10dp"
+                android:layout_width="match_parent"
+                android:background="#D8C2D0"
+                android:layout_height="1dp"/>
+-->
+
+            <!-- Have a problem? -->
+<!--
+            <LinearLayout
+                android:id="@+id/lineargmail2"
+                android:padding="5dp"
+                android:layout_margin="5dp"
+                android:layoutDirection="rtl"
+                android:background="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/alertgmail"
+                    android:src="@drawable/alert"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/almaraibold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:layout_marginRight="10dp"
+                    android:text=" لديك مشكلة؟"/>
+            </LinearLayout>
+-->
+            <View
+                android:layout_margin="10dp"
+                android:layout_width="match_parent"
+                android:background="#D8C2D0"
+                android:layout_height="1dp"/>
+
+            <!-- Not enjoying the app? -->
+            <LinearLayout
+                android:id="@+id/lineargmail3"
+                android:padding="5dp"
+                android:layout_margin="5dp"
+                android:layoutDirection="rtl"
+                android:background="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/gmag"
+                    android:src="@drawable/breakheart"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/almaraibold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:layout_marginRight="10dp"
+                    android:text="@string/not_enjoying_app"
+                    />
+            </LinearLayout>
+            <View
+                android:layout_margin="10dp"
+                android:layout_width="match_parent"
+                android:background="#D8C2D0"
+                android:layout_height="1dp"/>
+
+            <!-- Share the app -->
+            <LinearLayout
+                android:id="@+id/linearshare"
+                android:padding="5dp"
+                android:layout_margin="5dp"
+                android:layoutDirection="rtl"
+                android:background="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/shareapp"
+                    android:src="@drawable/returnvector"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/almaraibold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:layout_marginRight="10dp"
+                    android:text="@string/share_app_with_friends"
+                    />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Check our apps on Google Play -->
+       <!-- <TextView
+            android:textSize="15dp"
+            android:textColor="@color/black"
+            android:layout_width="match_parent"
+            android:layout_margin="20dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/almaraibold"
+            android:text="@string/rate_playstore"
+            />-->
+
+        <!-- App list -->
+        <LinearLayout
+            android:padding="6dp"
+            android:background="@color/white"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/checkourapps"
+                android:textColor="@color/purple_700"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/poppins"/>
+            <!-- Kitaba app -->
+            <LinearLayout
+                android:id="@+id/kitabalinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:layout_gravity="center"
+                android:background="@color/white"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/imgget"
+                    android:layout_gravity="center_vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="4dp"
+                    android:src="@drawable/get"
+                    android:scaleType="centerCrop" />
+
+                <LinearLayout
+                    android:layout_marginLeft="5dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:orientation="vertical"
+                    android:layoutDirection="ltr">
+
+                    <TextView
+                        android:textColor="@color/black"
+                        android:layout_gravity="end"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="15dp"
+                        android:textFontWeight="500"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/write_on_photos"
+                        />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/imgIconRight"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:layout_marginStart="10dp"
+                    android:src="@drawable/kitaba"
+                    android:scaleType="centerCrop" />
+            </LinearLayout>
+
+            <View
+                android:layout_margin="10dp"
+                android:layout_width="match_parent"
+                android:background="#D8C2D0"
+                android:layout_height="1dp"/>
+
+            <!-- Currency converter app -->
+            <LinearLayout
+                android:id="@+id/currencylinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:layout_gravity="center"
+                android:orientation="horizontal"
+                android:background="@color/white"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/imgget2"
+                    android:layout_gravity="center_vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/get"
+                    android:layout_margin="4dp"
+
+                    android:scaleType="centerCrop" />
+
+                <LinearLayout
+                    android:layout_marginLeft="5dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:orientation="vertical"
+                    android:layoutDirection="ltr">
+
+                    <TextView
+                        android:textColor="@color/black"
+                        android:layout_gravity="end"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="15dp"
+                        android:textFontWeight="500"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/currency_converter"
+                        />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/imgIconcurrency"
+                    android:layout_width="40dp"
+                    android:layout_gravity="end"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="10dp"
+                    android:src="@drawable/currency"
+                    android:scaleType="centerCrop" />
+            </LinearLayout>
+
+            <View
+                android:layout_margin="10dp"
+                android:layout_width="match_parent"
+                android:background="#D8C2D0"
+                android:layout_height="1dp"/>
+
+            <!-- Zakhrafa app -->
+            <LinearLayout
+                android:id="@+id/zaghrafa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:layout_gravity="center"
+                android:orientation="horizontal"
+                android:background="@color/white"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/imgzaghrfa"
+                    android:layout_gravity="center_vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/get"
+                    android:layout_margin="4dp"
+
+                    android:scaleType="centerCrop" />
+
+                <LinearLayout
+                    android:layout_marginLeft="5dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:orientation="vertical"
+                    android:layoutDirection="ltr">
+
+                    <TextView
+                        android:textColor="@color/black"
+                        android:layout_gravity="end"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="15dp"
+                        android:textFontWeight="500"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/decoration"
+                        />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/imzaghrafa"
+                    android:layout_width="40dp"
+                    android:layout_gravity="end"
+                    android:layout_height="40dp"
+                    android:background="@color/white"
+                    android:layout_marginStart="10dp"
+                    android:src="@drawable/zaghrafalogo"
+                    android:scaleType="centerCrop" />
+            </LinearLayout>
+
+            <View
+                android:layout_margin="10dp"
+                android:layout_width="match_parent"
+                android:background="#D8C2D0"
+                android:layout_height="1dp"/>
+
+            <!-- Khatawat app -->
+            <LinearLayout
+                android:id="@+id/khatawat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:layout_gravity="center"
+                android:orientation="horizontal"
+                android:background="@color/white"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/khatwatget"
+                    android:layout_gravity="center_vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/get"
+                    android:layout_margin="4dp"
+
+                    android:scaleType="centerCrop" />
+
+                <LinearLayout
+                    android:layout_marginLeft="5dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:orientation="vertical"
+                    android:layoutDirection="ltr">
+
+                    <TextView
+                        android:textColor="@color/black"
+                        android:layout_gravity="end"
+                        android:fontFamily="@font/poppins"
+                        android:textSize="15dp"
+                        android:textFontWeight="500"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/steps"
+                        />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/khatawatimgzakhrfa"
+                    android:layout_width="40dp"
+                    android:layout_gravity="end"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="10dp"
+                    android:src="@drawable/zatawaty"
+                    android:scaleType="centerCrop" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Banner Ad -->
+        <LinearLayout
+            android:layoutDirection="ltr"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.google.android.gms.ads.AdView
+                android:id="@+id/adView"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="10dp"
+                app:adSize="BANNER"
+                app:adUnitId="ca-app-pub-3940256099942544/6300978111"/>
+        </LinearLayout>
+
+        <!-- Privacy and Terms of Use -->
+        <LinearLayout
+            android:layoutDirection="ltr"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <TextView
+                android:id="@+id/txtprivacy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="16dp"
+                android:textColor="@color/black"
+                android:text="@string/privacy"
+                />
+            <TextView
+                android:id="@+id/txtcondition"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/black"
+                android:text="@string/terms_of_use"
+                />
+        </LinearLayout>
+
+
+    </LinearLayout>
+</ScrollView>

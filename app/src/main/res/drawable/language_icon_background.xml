@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Light Mode Background -->
+  <item android:state_enabled="true">
+    <shape android:shape="oval">
+      <solid android:color="@color/language_icon_background_light"/>
+    </shape>
+  </item>
+</selector>
